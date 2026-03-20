@@ -1,0 +1,15 @@
+{
+  "name": "discord-youtube-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that monitors YouTube channels and posts new videos",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/utils/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "rss-parser": "^3.13.0"
+  }
+}
